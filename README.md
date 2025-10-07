@@ -6,4 +6,4 @@ About 2 to 3 hours.
 
 ## Where there any parts of the lab you found challenging?
 
-I did not find any challenging issue.
+I did not find any challenges or issues.
